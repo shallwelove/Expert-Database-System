@@ -1,0 +1,725 @@
+{
+  "count": 20,
+  "experts": [
+    {
+      "id": 1,
+      "name": "刘博士",
+      "organization": "YY工业大学",
+      "department": "计算机学院",
+      "title": "教授",
+      "industry": "自然语言处理",
+      "social_positions": "XXX学会第6届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "计算机视觉",
+      "research_direction": null,
+      "expertise_summary": "研究方向为计算机视觉，在机器人领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "男",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "硕士",
+      "discipline": "计算机科学与技术（自然语言处理方向）",
+      "student_degree_level": "博士",
+      "other_intro": "长期从事计算机视觉研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "大数据",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 2,
+      "name": "林教授",
+      "organization": "CC信息工程大学",
+      "department": "电子信息学院",
+      "title": "副教授",
+      "industry": "云计算",
+      "social_positions": "XXX学会第5届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "5G通信",
+      "research_direction": null,
+      "expertise_summary": "研究方向为5G通信，在5G通信领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "女",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（云计算方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事5G通信研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv, 硕博Sheet3, 硕博Sheet1, 硕博Sheet2",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "云计算",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 1,
+      "outcome_count": 0,
+      "training_info_count": 1
+    },
+    {
+      "id": 3,
+      "name": "黄教授",
+      "organization": "AA理工大学",
+      "department": "自动化学院",
+      "title": "研究员",
+      "industry": "5G通信",
+      "social_positions": null,
+      "honors": null,
+      "research_domain": "自然语言处理",
+      "research_direction": null,
+      "expertise_summary": "研究方向为自然语言处理，在计算机视觉领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "男",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（5G通信方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事自然语言处理研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "自然语言处理",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 4,
+      "name": "陈教授",
+      "organization": "ZZ科技大学",
+      "department": "机械工程学院",
+      "title": "副研究员",
+      "industry": "自然语言处理",
+      "social_positions": "XXX学会第2届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "网络安全",
+      "research_direction": null,
+      "expertise_summary": "研究方向为网络安全，在计算机视觉领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "女",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "硕士",
+      "discipline": "计算机科学与技术（自然语言处理方向）",
+      "student_degree_level": "博士",
+      "other_intro": "长期从事网络安全研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "计算机视觉",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 5,
+      "name": "何教授",
+      "organization": "CC信息工程大学",
+      "department": "人工智能研究院",
+      "title": "高级工程师",
+      "industry": "计算机视觉",
+      "social_positions": "XXX学会第4届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "自然语言处理",
+      "research_direction": null,
+      "expertise_summary": "研究方向为自然语言处理，在5G通信领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "男",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（计算机视觉方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事自然语言处理研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "云计算",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 6,
+      "name": "何教授",
+      "organization": "CC信息工程大学",
+      "department": "网络空间安全学院",
+      "title": "教授级高工",
+      "industry": "区块链",
+      "social_positions": "XXX学会第5届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "5G通信",
+      "research_direction": null,
+      "expertise_summary": "研究方向为5G通信，在大数据领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "女",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（区块链方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事5G通信研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv, 硕博Sheet3",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "计算机视觉",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 7,
+      "name": "林教授",
+      "organization": "CC信息工程大学",
+      "department": "软件学院",
+      "title": "博导",
+      "industry": "计算机视觉",
+      "social_positions": "XXX学会第2届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "自然语言处理",
+      "research_direction": null,
+      "expertise_summary": "研究方向为自然语言处理，在区块链领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "男",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "硕士",
+      "discipline": "计算机科学与技术（计算机视觉方向）",
+      "student_degree_level": "博士",
+      "other_intro": "长期从事自然语言处理研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv, 硕博Sheet3",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "云计算",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 8,
+      "name": "周教授",
+      "organization": "BB师范大学",
+      "department": "大数据研究院",
+      "title": "硕导",
+      "industry": "物联网",
+      "social_positions": "XXX学会第2届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "计算机视觉",
+      "research_direction": null,
+      "expertise_summary": "研究方向为计算机视觉，在大数据领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "女",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（物联网方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事计算机视觉研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv, 硕博Sheet3",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "物联网",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 9,
+      "name": "周教授",
+      "organization": "BB师范大学",
+      "department": "计算机学院",
+      "title": "系主任",
+      "industry": "人工智能",
+      "social_positions": "XXX学会第9届理事",
+      "honors": null,
+      "research_domain": "大数据",
+      "research_direction": null,
+      "expertise_summary": "研究方向为大数据，在人工智能领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "男",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（人工智能方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事大数据研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "人工智能",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 10,
+      "name": "梁博士",
+      "organization": "EE交通大学",
+      "department": "电子信息学院",
+      "title": "学科带头人",
+      "industry": "网络安全",
+      "social_positions": "XXX学会第7届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "物联网",
+      "research_direction": null,
+      "expertise_summary": "研究方向为物联网，在区块链领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "女",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "硕士",
+      "discipline": "计算机科学与技术（网络安全方向）",
+      "student_degree_level": "博士",
+      "other_intro": "长期从事物联网研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv, 硕博Sheet1",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "5G通信",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 1
+    },
+    {
+      "id": 11,
+      "name": "郭教授",
+      "organization": "DD海洋大学",
+      "department": "自动化学院",
+      "title": "教授",
+      "industry": "云计算",
+      "social_positions": "XXX学会第1届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "计算机视觉",
+      "research_direction": null,
+      "expertise_summary": "研究方向为计算机视觉，在机器人领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "男",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（云计算方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事计算机视觉研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv, 硕博Sheet3",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "计算机视觉",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 12,
+      "name": "韩教授",
+      "organization": "GG电子科技大学",
+      "department": "机械工程学院",
+      "title": "副教授",
+      "industry": "大数据",
+      "social_positions": "XXX学会第8届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "网络安全",
+      "research_direction": null,
+      "expertise_summary": "研究方向为网络安全，在自然语言处理领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "女",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（大数据方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事网络安全研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv, 硕博Sheet3",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "大数据",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 13,
+      "name": "赵教授",
+      "organization": "AA理工大学",
+      "department": "人工智能研究院",
+      "title": "研究员",
+      "industry": "大数据",
+      "social_positions": "XXX学会第4届理事",
+      "honors": null,
+      "research_domain": "网络安全",
+      "research_direction": null,
+      "expertise_summary": "研究方向为网络安全，在物联网领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "男",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "硕士",
+      "discipline": "计算机科学与技术（大数据方向）",
+      "student_degree_level": "博士",
+      "other_intro": "长期从事网络安全研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "人工智能",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 14,
+      "name": "梁教授",
+      "organization": "EE交通大学",
+      "department": "网络空间安全学院",
+      "title": "副研究员",
+      "industry": "5G通信",
+      "social_positions": "XXX学会第6届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "自然语言处理",
+      "research_direction": null,
+      "expertise_summary": "研究方向为自然语言处理，在人工智能领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "女",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（5G通信方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事自然语言处理研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "云计算",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 15,
+      "name": "郭教授",
+      "organization": "DD海洋大学",
+      "department": "软件学院",
+      "title": "高级工程师",
+      "industry": "大数据",
+      "social_positions": "XXX学会第0届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "网络安全",
+      "research_direction": null,
+      "expertise_summary": "研究方向为网络安全，在人工智能领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "男",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（大数据方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事网络安全研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "物联网",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 16,
+      "name": "宋博士",
+      "organization": "FF航空航天大学",
+      "department": "大数据研究院",
+      "title": "教授级高工",
+      "industry": "机器人",
+      "social_positions": "XXX学会第0届理事",
+      "honors": null,
+      "research_domain": "自然语言处理",
+      "research_direction": null,
+      "expertise_summary": "研究方向为自然语言处理，在机器人领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "女",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "硕士",
+      "discipline": "计算机科学与技术（机器人方向）",
+      "student_degree_level": "博士",
+      "other_intro": "长期从事自然语言处理研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "大数据",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 17,
+      "name": "赵教授",
+      "organization": "AA理工大学",
+      "department": "计算机学院",
+      "title": "博导",
+      "industry": "云计算",
+      "social_positions": null,
+      "honors": null,
+      "research_domain": "大数据",
+      "research_direction": null,
+      "expertise_summary": "研究方向为大数据，在计算机视觉领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "男",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（云计算方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事大数据研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "机器人",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 18,
+      "name": "吴教授",
+      "organization": "BB师范大学",
+      "department": "电子信息学院",
+      "title": "硕导",
+      "industry": "5G通信",
+      "social_positions": "XXX学会第4届理事",
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "云计算",
+      "research_direction": null,
+      "expertise_summary": "研究方向为云计算，在云计算领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "女",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（5G通信方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事云计算研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv, 硕博Sheet3, 硕博Sheet1, 硕博Sheet2",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "自然语言处理",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 1,
+      "outcome_count": 0,
+      "training_info_count": 1
+    },
+    {
+      "id": 19,
+      "name": "陈教授",
+      "organization": "ZZ科技大学",
+      "department": "自动化学院",
+      "title": "系主任",
+      "industry": "区块链",
+      "social_positions": "XXX学会第2届理事",
+      "honors": null,
+      "research_domain": "机器人",
+      "research_direction": null,
+      "expertise_summary": "研究方向为机器人，在大数据领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "男",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "硕士",
+      "discipline": "计算机科学与技术（区块链方向）",
+      "student_degree_level": "博士",
+      "other_intro": "长期从事机器人研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "网络安全",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    },
+    {
+      "id": 20,
+      "name": "陈博士",
+      "organization": "ZZ科技大学",
+      "department": "机械工程学院",
+      "title": "学科带头人",
+      "industry": "人工智能",
+      "social_positions": null,
+      "honors": "国家杰出青年基金获得者（脱敏示例）",
+      "research_domain": "机器人",
+      "research_direction": null,
+      "expertise_summary": "研究方向为机器人，在人工智能领域有丰富经验",
+      "cooperation_points": null,
+      "gender": "女",
+      "birth_date": null,
+      "political_status": null,
+      "highest_degree": "博士",
+      "discipline": "计算机科学与技术（人工智能方向）",
+      "student_degree_level": "硕士",
+      "other_intro": "长期从事机器人研究，发表高水平论文多篇",
+      "data_source": "台账导入: 专家智库资源台账.csv",
+      "status": "active",
+      "tag_examples": [
+        {
+          "name": "物联网",
+          "category": "domain"
+        },
+        {
+          "name": "硕博联培",
+          "category": "cooperation"
+        }
+      ],
+      "comm_record_count": 0,
+      "outcome_count": 0,
+      "training_info_count": 0
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+共 29 组重复专家:
+
+1. 党亚峥 @ 上海理工大学 (2 条)
+   - id=195, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=196, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+2. 刘勇 @ 上海理工大学 (4 条)
+   - id=219, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=220, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=221, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=222, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+3. 孟巧玲 @ 上海理工大学 (2 条)
+   - id=229, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=230, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+4. 季利鹏 @ 上海理工大学 (9 条)
+   - id=198, title=中级, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=199, title=中级, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=200, title=中级, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=223, title=中级, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=224, title=中级, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=225, title=中级, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=226, title=中级, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=227, title=中级, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=228, title=中级, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+5. 尹梓名 @ 上海理工大学 (3 条)
+   - id=207, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=208, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=209, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+
+6. 廖奇峰 @ 上海科技大学 (6 条)
+   - id=184, title=正高级, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=185, title=正高级, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=186, title=正高级, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=187, title=正高级, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=188, title=正高级, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=189, title=正高级, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+
+7. 张宇玲 @ 上海理工大学 (2 条)
+   - id=205, title=高级实验师, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=206, title=高级实验师, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+8. 张建平 @ 上海杉达学院 (2 条)
+   - id=217, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=218, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+9. 张振中 @ 东华大学 (2 条)
+   - id=130, title=教授, source=硕博候选名单-Sheet3
+   - id=132, title=教授, source=硕博候选名单-Sheet3
+
+10. 张洁 @ 东华大学 (4 条)
+   - id=191, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=192, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=193, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=194, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+11. 张越 @ 上海理工大学 (3 条)
+   - id=213, title=讲师, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=214, title=讲师, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=215, title=讲师, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+12. 方捻 @ 上海大学 (3 条)
+   - id=177, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=178, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=179, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+13. 朱丽萍 @ 东华大学 (2 条)
+   - id=182, title=副研究员, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=183, title=副研究员, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+
+14. 李代禧 @ 上海理工大学 (2 条)
+   - id=233, title=沪江教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=234, title=沪江教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+15. 李冰 @ 上海理工大学 (2 条)
+   - id=211, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=212, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+16. 李烨 @ 上海理工大学 (2 条)
+   - id=231, title=高级工程师, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=232, title=高级工程师, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+17. 李险峰 @ 上海大学 (2 条)
+   - id=138, title=副研究员, source=硕博候选名单-Sheet3
+   - id=167, title=教授, source=硕博候选名单-Sheet3
+
+18. 李险峰 @ 上海理工大学 (4 条)
+   - id=118, title=教授, source=硕博候选名单-Sheet3
+   - id=119, title=教授, source=硕博候选名单-Sheet3
+   - id=123, title=副教授, source=硕博候选名单-Sheet3
+   - id=151, title=副教授, source=硕博候选名单-Sheet3
+
+19. 李险峰 @ 同济大学 (2 条)
+   - id=163, title=特聘研究员, source=硕博候选名单-Sheet3
+   - id=169, title=特聘研究员, source=硕博候选名单-Sheet3
+
+20. 李险峰 @ 复旦大学 (2 条)
+   - id=126, title=暂不方便透露, source=硕博候选名单-Sheet3
+   - id=141, title=暂不方便透露, source=硕博候选名单-Sheet3
+
+21. 沈希忠 @ 上海应用技术大学 (3 条)
+   - id=175, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=176, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=180, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+22. 王永芳 @ 上海大学 (5 条)
+   - id=170, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=171, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=172, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=173, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=174, title=教授, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+
+23. 田琳琳 @ 东华大学 (3 条)
+   - id=133, title=副教授, source=硕博候选名单-Sheet3
+   - id=134, title=副教授, source=硕博候选名单-Sheet3
+   - id=145, title=副教授, source=硕博候选名单-Sheet3
+
+24. 肖仰华 @ 复旦大学 (2 条)
+   - id=125, title=暂不方便透露, source=硕博候选名单-Sheet3
+   - id=127, title=暂不方便透露, source=硕博候选名单-Sheet3
+
+25. 胡卓焕 @ 上海理工大学 (2 条)
+   - id=201, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+   - id=204, title=副教授, source=硕博候选名单-Sheet3, 硕博Sheet2
+
+26. 裴颂文 @ 上海应用技术大学 (3 条)
+   - id=152, title=教授, source=硕博候选名单-Sheet3
+   - id=154, title=教授, source=硕博候选名单-Sheet3
+   - id=155, title=教授, source=硕博候选名单-Sheet3
+
+27. 裴颂文 @ 上海理工大学 (3 条)
+   - id=115, title=教授, source=硕博候选名单-Sheet3
+   - id=116, title=教授, source=硕博候选名单-Sheet3
+   - id=117, title=教授, source=硕博候选名单-Sheet3
+
+28. 闫理坦 @ 东华大学 (2 条)
+   - id=135, title=教授, source=硕博候选名单-Sheet3
+   - id=136, title=教授, source=硕博候选名单-Sheet3
+
+29. 陈永保 @ 上海理工大学 (3 条)
+   - id=120, title=副高, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=202, title=副高, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
+   - id=203, title=副高, source=硕博候选名单-Sheet3, 硕博Sheet1, 硕博Sheet2
